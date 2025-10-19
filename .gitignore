@@ -1,0 +1,23 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# System
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node (nếu có frontend sau này)
+node_modules/
+dist/
+
+# Others
+.env
